@@ -2,6 +2,10 @@
 
 `XlsCompareX` is a Windows desktop tool for comparing two Excel or delimited text files side by side and reviewing their differences quickly.
 
+## Screenshot
+
+![XlsCompareX Screenshot](images/screenshot.png)
+
 ## Overview
 
 - Compare `Source` and `Target` files
